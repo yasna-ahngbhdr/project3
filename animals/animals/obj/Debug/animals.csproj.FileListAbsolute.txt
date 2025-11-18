@@ -1,0 +1,12 @@
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\bhdr\animals\animals\bin\Debug\animals.exe.config
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\bhdr\animals\animals\obj\Debug\animals.csprojResolveAssemblyReference.cache
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\bhdr\animals\animals\bin\Debug\animals.exe
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\bhdr\animals\animals\bin\Debug\animals.pdb
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\bhdr\animals\animals\obj\Debug\animals.exe
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\bhdr\animals\animals\obj\Debug\animals.pdb
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\animals\animals\bin\Debug\animals.exe.config
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\animals\animals\obj\Debug\animals.exe
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\animals\animals\obj\Debug\animals.pdb
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\animals\animals\bin\Debug\animals.exe
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\animals\animals\bin\Debug\animals.pdb
+C:\Users\SOROUSH.DESKTOP-H429PF0\Desktop\animals\animals\obj\Debug\animals.csprojResolveAssemblyReference.cache
